@@ -1,0 +1,21 @@
+# Ignore uploaded and generated media
+uploads/
+thumbnails/
+videos/
+*.mp4
+*.jpg
+*.png
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Ignore config and cache
+.env
+*.log
+
+# Ignore IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

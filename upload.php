@@ -19,9 +19,8 @@ $allowedTypes = ['video/mp4', 'video/quicktime', 'video/x-ms-wmv', 'video/x-flv'
 $maxUploadMB = 500; // Maximum file size in MB
 
 // FFmpeg & FFprobe paths (adjust to your environment)
-$ffmpegPath  = 'C:\\ffmpeg\\bin\\ffmpeg.exe';
-$ffprobePath = 'C:\\ffmpeg\\bin\\ffprobe.exe';
-
+$ffmpegPath = '/usr/bin/ffmpeg';
+$ffprobePath = '/usr/bin/ffprobe';
 // ------------------------------
 // VALIDATE REQUEST
 // ------------------------------

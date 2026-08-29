@@ -1,12 +1,14 @@
 <?php
 session_start();
 require_once 'conn.php';
+require_once 'csrf.php';
 
 // Only allow logged-in users
 if (!isset($_SESSION['user_id'])) {
     echo json_encode(['success' => false, 'message' => 'Unauthorized']);
     exit;
 }
+csrf_verify();
 
 // Validate ID
 if (empty($_POST['id']) || !is_numeric($_POST['id'])) {

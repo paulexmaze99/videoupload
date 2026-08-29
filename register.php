@@ -1,5 +1,6 @@
 <?php
 session_start();
+require_once 'csrf.php';
 require_once 'conn.php';
 require_once 'dark_mode.php';
 
@@ -7,6 +8,8 @@ if (isset($_SESSION['user_id'])) {
     header("Location: index.php");
     exit();
 }
+
+csrf_verify();
 
 $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {

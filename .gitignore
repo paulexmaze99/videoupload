@@ -13,6 +13,7 @@ videos/
 # Ignore config and cache
 .env
 *.log
+conn.php
 
 # Ignore IDE and OS files
 .vscode/

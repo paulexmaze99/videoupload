@@ -1,5 +1,8 @@
 <?php
 require_once 'conn.php';
+require_once 'csrf.php';
+
+csrf_verify();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   $category = trim($_POST['category'] ?? '');
